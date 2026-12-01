@@ -1,0 +1,16 @@
+{
+  "name": "azkar-bot",
+  "version": "1.0.0",
+  "description": "Discord azkar bot: morning and evening adhkar on demand and on a daily schedule.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
