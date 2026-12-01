@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/azkar-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/azkar_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Dark Studio` `Azkar` `Islamic` `Scheduler` `Utility`
 
 ## 🚀 Setup
